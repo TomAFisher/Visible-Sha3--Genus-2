@@ -1,8 +1,9 @@
 # Visible-Sha3--Genus-2
 
-This is a repository for Magma code related to the paper
+Magma code for computing visible 3-torsion in the Tate-Shafarevich group of a genus 2 Jacobian
 
-Visible 3-torsion in the Tate-Shafarevich group of a genus 2 Jacobian
-by Tom Fisher and Lazar Radicevic
+This MAGMA code accompanies the paper
+
+T.A. Fisher and L. Radicevic, Visible 3-torsion in the Tate-Shafarevich group of a genus 2 Jacobian
 
 The code will be added here shortly after the paper appears on the arXiv.
